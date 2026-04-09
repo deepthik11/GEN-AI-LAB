@@ -1,0 +1,19 @@
+Artificial Intelligence, commonly known as AI, is a branch of computer science that focuses on creating machines capable of performing tasks that typically require human intelligence.
+AI systems can learn from data, recognize patterns, and make decisions with minimal human intervention.
+The goal of AI is to simulate human intelligence in machines.
+
+AI is used in many areas of daily life.
+For example, voice assistants like Siri and Alexa use AI to understand and respond to user commands.
+Recommendation systems on platforms like Netflix and YouTube also use AI to suggest content.
+
+Machine Learning is a subset of AI.
+It allows machines to learn from data without being explicitly programmed.
+There are three main types of machine learning: supervised, unsupervised, and reinforcement learning.
+
+Deep Learning is a type of machine learning that uses neural networks.
+These networks are inspired by the human brain.
+They are especially useful for image and speech recognition tasks.
+
+AI is widely used in healthcare.
+It helps doctors diagnose diseases more accurately.
+AI can analyze medical images and detect abnormalities.
